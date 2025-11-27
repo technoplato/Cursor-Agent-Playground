@@ -1,0 +1,11 @@
+# Netlify configuration for monorepo
+# Each project has its own netlify.toml in its directory
+
+[build]
+  publish = "dist"
+  command = "echo 'Please deploy individual projects from their directories'"
+
+[[redirects]]
+  from = "/"
+  to = "/dependency-demo"
+  status = 302
