@@ -1,0 +1,19 @@
+{
+  "name": "cursor-agent-playground",
+  "version": "1.0.0",
+  "description": "Monorepo for deployable mini projects from dependency library brainstorm",
+  "private": true,
+  "workspaces": [
+    "projects/*"
+  ],
+  "scripts": {
+    "build:all": "npm run build --workspaces",
+    "dev:dependency-demo": "cd projects/dependency-demo && npm run dev",
+    "dev:miracle": "cd projects/miracle-demo && npm run dev",
+    "dev:content-publisher": "cd projects/content-publisher && npm run dev",
+    "dev:llm-agent": "cd projects/llm-agent-interface && npm run dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
